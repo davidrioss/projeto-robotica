@@ -1,0 +1,15 @@
+{
+    "missao": 5,
+    "status": "SUBSTITUIDO",
+    "recebimento": "2026-12-21T17:24:48-03:00",
+    "chegada": "2026-12-21T17:24:56-03:00",
+    "tempo_segundos": 8.163,
+    "inicio_x": 2.5637,
+    "inicio_y": -0.418,
+    "destino_x": 2.4798,
+    "destino_y": -0.6695,
+    "distancia_reta_m": 0.265,
+    "distancia_planejada_m": 0.399,
+    "distancia_real_m": 0.112,
+    "velocidade_media_m_s": 0.014
+}
