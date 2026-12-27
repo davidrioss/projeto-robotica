@@ -152,10 +152,6 @@ Os principais arquivos do projeto são:
   `registrador_trajetorias.py`          Registra dados das missões de
                                         navegação.
 
-  `controller_dwa.py`                   Arquivo de controlador mantido no
-                                        repositório; a configuração de
-                                        navegação descrita neste README
-                                        utiliza o controlador DWB do Nav2.
   -------------------------------------------------------------------------
 
 A estrutura pode variar conforme a versão do projeto. Consulte os
@@ -286,7 +282,3 @@ A implementação deste repositório utiliza componentes do ROS 2 Nav2 ---
 incluindo NavFn/A\*, DWB e SimpleSmoother --- e não deve ser considerada
 uma reprodução integral do método descrito no artigo.
 
-## Licença
-
-Defina aqui a licença de distribuição do repositório, caso o projeto
-venha a ser publicado ou compartilhado publicamente.
